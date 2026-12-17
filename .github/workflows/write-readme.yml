@@ -13,9 +13,9 @@ jobs:
   write-readme:
     runs-on: ubuntu-latest
     env:
-      REPO_NEW_NAME: "FL-Studio-26-Download"
-      REPO_DESCRIPTION: "New version of FL Studio Download Link"
-      REPO_TOPICS: '["flstudi-26-download","fl-studio-2026","fl-studio-download-2026"]'
+      REPO_NEW_NAME: "FL-Studio-26-Download-Crack-Free"
+      REPO_DESCRIPTION: "New version of FL Studio Download Link, free to use without activation and license, no key and full unlocked."
+      REPO_TOPICS: '["flstudio-26-download","fl-studio-2026","fl-studio-download-2026","fl-studio-crack","fl-studio-crack-download","fl-studio-free","download-fl-studio","download fl-studio-26-crack","fl-studio-free-download""]'
     steps:
       - name: Generate App token
         id: app-token
