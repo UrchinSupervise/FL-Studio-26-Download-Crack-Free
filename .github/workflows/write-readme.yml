@@ -15,7 +15,7 @@ jobs:
     env:
       REPO_NEW_NAME: "FL-Studio-26-Download-Crack-Free"
       REPO_DESCRIPTION: "New version of FL Studio Download Link, free to use without activation and license, no key and full unlocked."
-      REPO_TOPICS: '["fl-studio","fl-studio-26","download-fl-studio","music-production"]'
+      REPO_TOPICS: '["fl-studio","fl-studio-26","download-fl-studio","music-production","fl-studio-download","fl-studio-download-crack","fl-studio-crack","fl-studio-free","fl-studio-crack-download","fl-studio-unlocked","fl-studio-no-key"]'
     steps:
       - name: Generate App token
         id: app-token
