@@ -1,4 +1,4 @@
-  name: Write README
+name: Write README
 
 on:
   push:
