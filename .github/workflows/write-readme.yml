@@ -106,7 +106,18 @@ jobs:
 
           call_api PATCH "$api" "$(jq -n --arg description "$REPO_DESCRIPTION" '{description: $description}')"
           call_api PUT "$api/topics" "$(jq -n --argjson names "$REPO_TOPICS" '{names: $names}')"
-
+          
+      - name: Commit and push README.md
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "README.md has no changes"
+          else
+            git commit -m "Update README.md"
+            git push
+          fi
       - name: Rename repository
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
